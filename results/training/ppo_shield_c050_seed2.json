@@ -1,0 +1,28 @@
+{
+  "name": "ppo_shield_c050_seed2",
+  "shield": true,
+  "override_cost": 0.5,
+  "seed": 2,
+  "steps": 1000000,
+  "train_seconds": 768.5622016999996,
+  "test": {
+    "2D": {
+      "episodes": 200,
+      "reached_pct": 98.5,
+      "collided_pct": 2.0,
+      "violated_pct": 14.000000000000002,
+      "time_to_goal": 11.01319796954315,
+      "personal_s": 3.7685000000000004,
+      "closest": 0.6090999583659911
+    },
+    "3D": {
+      "episodes": 200,
+      "reached_pct": 99.5,
+      "collided_pct": 0.5,
+      "violated_pct": 13.0,
+      "time_to_goal": 13.076381909547738,
+      "personal_s": 4.359000000000001,
+      "closest": 0.6194145845961323
+    }
+  }
+}

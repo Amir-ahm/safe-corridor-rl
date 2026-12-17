@@ -1,0 +1,25 @@
+{
+  "name": "ppo_plain_seed1",
+  "shield": false,
+  "seed": 1,
+  "steps": 1000000,
+  "train_seconds": 559.8099247999999,
+  "test": {
+    "2D": {
+      "episodes": 200,
+      "reached_pct": 88.0,
+      "collided_pct": 12.0,
+      "violated_pct": 49.5,
+      "time_to_goal": 10.182954545454548,
+      "closest": 0.5039301657223916
+    },
+    "3D": {
+      "episodes": 200,
+      "reached_pct": 83.5,
+      "collided_pct": 16.5,
+      "violated_pct": 51.0,
+      "time_to_goal": 11.055688622754491,
+      "closest": 0.4926155181705476
+    }
+  }
+}

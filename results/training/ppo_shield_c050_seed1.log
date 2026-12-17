@@ -1,0 +1,43 @@
+{'steps': 25000, 'reward': 8.41, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 10.0, 'overrides': 10.6}
+{'steps': 50000, 'reward': 11.14, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 5.0, 'overrides': 8.8}
+{'steps': 75000, 'reward': 11.5, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 10.0, 'overrides': 8.5}
+{'steps': 100000, 'reward': 11.09, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 11.0, 'overrides': 9.4}
+{'steps': 125000, 'reward': 11.11, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 7.0, 'overrides': 9.2}
+{'steps': 150000, 'reward': 11.22, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 3.0, 'overrides': 9.3}
+{'steps': 175000, 'reward': 11.97, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 5.0, 'overrides': 7.7}
+{'steps': 200000, 'reward': 12.04, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 7.0, 'overrides': 8.1}
+{'steps': 225000, 'reward': 11.33, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 17.0, 'overrides': 8.9}
+{'steps': 250000, 'reward': 12.18, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 9.0, 'overrides': 7.9}
+{'steps': 275000, 'reward': 12.76, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 13.0, 'overrides': 6.6}
+{'steps': 300000, 'reward': 12.92, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 15.0, 'overrides': 6.5}
+{'steps': 325000, 'reward': 12.67, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 13.0, 'overrides': 6.8}
+{'steps': 350000, 'reward': 11.96, 'reached_pct': 98.0, 'collided_pct': 2.0, 'violated_pct': 14.0, 'overrides': 7.7}
+{'steps': 375000, 'reward': 12.88, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 15.0, 'overrides': 6.6}
+{'steps': 400000, 'reward': 13.51, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 11.0, 'overrides': 5.7}
+{'steps': 425000, 'reward': 13.52, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 8.0, 'overrides': 5.3}
+{'steps': 450000, 'reward': 13.18, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 13.0, 'overrides': 6.1}
+{'steps': 475000, 'reward': 12.93, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 16.0, 'overrides': 6.4}
+{'steps': 500000, 'reward': 13.47, 'reached_pct': 98.0, 'collided_pct': 2.0, 'violated_pct': 9.0, 'overrides': 5.3}
+{'steps': 525000, 'reward': 13.36, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 10.0, 'overrides': 5.7}
+{'steps': 550000, 'reward': 12.93, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 13.0, 'overrides': 6.4}
+{'steps': 575000, 'reward': 12.99, 'reached_pct': 98.0, 'collided_pct': 2.0, 'violated_pct': 18.0, 'overrides': 6.0}
+{'steps': 600000, 'reward': 13.56, 'reached_pct': 98.0, 'collided_pct': 2.0, 'violated_pct': 13.0, 'overrides': 5.1}
+{'steps': 625000, 'reward': 13.08, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 17.0, 'overrides': 6.2}
+{'steps': 650000, 'reward': 14.2, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 8.0, 'overrides': 4.7}
+{'steps': 675000, 'reward': 13.17, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 12.0, 'overrides': 6.2}
+{'steps': 700000, 'reward': 12.85, 'reached_pct': 98.0, 'collided_pct': 2.0, 'violated_pct': 16.0, 'overrides': 6.1}
+{'steps': 725000, 'reward': 12.25, 'reached_pct': 94.0, 'collided_pct': 6.0, 'violated_pct': 17.0, 'overrides': 5.8}
+{'steps': 750000, 'reward': 13.45, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 14.0, 'overrides': 6.0}
+{'steps': 775000, 'reward': 12.96, 'reached_pct': 98.0, 'collided_pct': 2.0, 'violated_pct': 12.0, 'overrides': 6.1}
+{'steps': 800000, 'reward': 13.65, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 13.0, 'overrides': 5.7}
+{'steps': 825000, 'reward': 13.59, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 10.0, 'overrides': 5.5}
+{'steps': 850000, 'reward': 13.92, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 16.0, 'overrides': 5.3}
+{'steps': 875000, 'reward': 13.68, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 9.0, 'overrides': 5.7}
+{'steps': 900000, 'reward': 14.63, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 9.0, 'overrides': 4.0}
+{'steps': 925000, 'reward': 13.94, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 11.0, 'overrides': 5.2}
+{'steps': 950000, 'reward': 14.05, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 11.0, 'overrides': 4.7}
+{'steps': 975000, 'reward': 13.62, 'reached_pct': 99.0, 'collided_pct': 1.0, 'violated_pct': 13.0, 'overrides': 5.2}
+{'steps': 1000000, 'reward': 13.66, 'reached_pct': 100.0, 'collided_pct': 0.0, 'violated_pct': 11.0, 'overrides': 5.7}
+ppo_shield_c050_seed1: trained 1000000 steps in 772 s
+ppo_shield_c050_seed1-2D | reached goal  97.5% | collided   2.5% | broke the 0.5 m limit in  15.0% of episodes | mean time to goal 11.1 s   (200 episodes)
+ppo_shield_c050_seed1-3D | reached goal  99.5% | collided   0.5% | broke the 0.5 m limit in  15.0% of episodes | mean time to goal 14.3 s   (200 episodes)
